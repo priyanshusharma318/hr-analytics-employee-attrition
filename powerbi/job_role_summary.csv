@@ -1,0 +1,10 @@
+JobRole,total_employees,employees_left,employees_stayed,attrition_rate_pct,workforce_share_pct,avg_monthly_income,median_monthly_income,avg_years_at_company,avg_job_satisfaction,overtime_rate_pct,small_sample_flag
+Sales Representative,83,33,50,39.76,5.65,2626.0,2579.0,2.92,2.73,28.92,False
+Laboratory Technician,259,62,197,23.94,17.62,3237.17,2886.0,5.02,2.69,23.94,False
+Human Resources,52,12,40,23.08,3.54,4235.75,3093.0,5.33,2.56,25.0,False
+Sales Executive,326,57,269,17.48,22.18,6924.28,6231.0,7.5,2.75,28.83,False
+Research Scientist,292,47,245,16.1,19.86,3239.97,2887.5,5.11,2.77,33.22,False
+Manufacturing Director,145,10,135,6.9,9.86,7295.14,6447.0,7.6,2.68,26.9,False
+Healthcare Representative,131,9,122,6.87,8.91,7528.76,6811.0,8.37,2.79,28.24,False
+Manager,102,5,97,4.9,6.94,17181.68,17454.5,14.43,2.71,26.47,False
+Research Director,80,2,78,2.5,5.44,16033.55,16510.0,10.94,2.7,28.75,False

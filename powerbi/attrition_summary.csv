@@ -1,0 +1,20 @@
+Dimension,Category,total_employees,employees_left,employees_stayed,attrition_rate_pct,workforce_share_pct
+OverTime,No,1054,110,944,10.44,71.7
+OverTime,Yes,416,127,289,30.53,28.3
+SalaryBand,Low,395,113,282,28.61,26.87
+SalaryBand,Lower-Middle,354,50,304,14.12,24.08
+SalaryBand,Upper-Middle,388,40,348,10.31,26.39
+SalaryBand,High,333,34,299,10.21,22.65
+AgeGroup,Under 25,97,38,59,39.18,6.6
+AgeGroup,25–34,554,112,442,20.22,37.69
+AgeGroup,35–44,505,51,454,10.1,34.35
+AgeGroup,45–54,245,25,220,10.2,16.67
+AgeGroup,55+,69,11,58,15.94,4.69
+TenureGroup,Less than 1 year,44,16,28,36.36,2.99
+TenureGroup,1–2 years,298,86,212,28.86,20.27
+TenureGroup,3–5 years,434,60,374,13.82,29.52
+TenureGroup,6–10 years,448,55,393,12.28,30.48
+TenureGroup,More than 10 years,246,20,226,8.13,16.73
+MaritalStatus,Married,673,84,589,12.48,45.78
+MaritalStatus,Single,470,120,350,25.53,31.97
+MaritalStatus,Divorced,327,33,294,10.09,22.24

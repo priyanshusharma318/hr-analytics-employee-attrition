@@ -1,0 +1,4 @@
+Department,total_employees,employees_left,employees_stayed,attrition_rate_pct,workforce_share_pct,avg_monthly_income,median_monthly_income,avg_years_at_company,avg_job_satisfaction,overtime_rate_pct
+Sales,446,92,354,20.63,30.34,6959.17,5754.5,7.28,2.75,28.7
+Human Resources,63,12,51,19.05,4.29,6654.51,3886.0,7.24,2.6,26.98
+Research & Development,961,133,828,13.84,65.37,6281.25,4374.0,6.86,2.73,28.2
